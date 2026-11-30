@@ -1,0 +1,35 @@
+{
+ "ejemplo": {
+  "title": "EJEMPLO · la máquina de muestra",
+  "name": "EJEMPLO",
+  "sub": "la máquina de muestra",
+  "etapas": [
+   "RECIBIR",
+   "TRABAJAR",
+   "REVISAR",
+   "ENTREGAR"
+  ],
+  "start": "en la tolva",
+  "unit": "{ color: 0xffe9a0, emissive: 0xd9a520, thread: 0xffd24a }",
+  "dur": 70,
+  "views": [
+   [
+    "maq",
+    "Máquina"
+   ],
+   [
+    "vapor",
+    "Vapor"
+   ],
+   [
+    "alq",
+    "Alquimia"
+   ],
+   [
+    "elec",
+    "Electricidad"
+   ]
+  ],
+  "note": "Máquina de muestra. La unidad entra por la tolva y cae por un caño a la noria, que la máquina de vapor hace girar por correa y engranaje. La noria la sube y la suelta del otro lado; baja a la bandeja, donde la revisa el cristal, y de ahí al yunque: un electroimán suelta el sello y la unidad rueda al cuenco de salida. Qué hace cada paso por dentro todavía no está dibujado."
+ }
+}
