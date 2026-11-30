@@ -19,3 +19,14 @@ El resultado es una página web autosuficiente que se gira, se desplaza y se ale
 - Una sesión que pueda ejecutar código (Node 22 o más nuevo) e instalar `three@0.147.0` con npm.
 - Chrome o Chromium para las pruebas.
 - Tiempo: cada máquina lleva entre media hora y más de una hora de trabajo.
+
+## Qué ejecuta y qué no
+
+- Instala la librería `three` en su versión exacta 0.147.0 desde npm, dentro de la carpeta de trabajo.
+- Corre dos scripts de Node que vienen en el plugin: `armar.mjs`, que junta los módulos en una sola página HTML, y `probar.mjs`, que abre esa página en un Chrome local sin cabeza para recorrerla y sacarle capturas.
+- No envía datos a ningún servicio, no lee credenciales y no modifica nada fuera de la carpeta de trabajo.
+- La página que produce no carga nada de afuera y no tiene sonido.
+
+## Autor
+
+Charly Gonzo.
